@@ -1,0 +1,117 @@
+html {
+    height: 100%;
+}
+
+@font-face {
+    font-family: "GetSchwifty";
+    src: url(../fonts/get-schwifty/get_schwifty.ttf);
+}
+
+:root {
+    --blueRick: #00BFFF;
+    --yellowMorty: #FFD300;
+    --greePortal: #00FF9C;
+    --blackBg: #0A0A0A;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--blackBg)
+}
+
+#tsparticles-estrelas, #tsparticles-portais {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+#tsparticles-portais {
+    z-index: -1; /* Fica em cima das estrelas, mas atrás do texto */
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+}
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: var(--greePortal);
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 100;
+}
+
+.search-input {
+    width: 140px;
+}
+
+.filtros {
+    display: flex;
+    height: 50px;
+    justify-content: center;
+    width: 100%;
+    background: var(--yellowMorty);
+}
+
+.filtros button {
+    width: 100px;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    width: 90%;
+    height: 100px;
+    padding: 10px;
+    background-color: #a8aca885;
+    border: 1px solid white;
+    border-radius: 10px;
+    
+    font-family: "GetSchwifty", cursive;
+    
+}
+
+.foto img{
+    width: 100px;
+}
+
+.card .info p {
+  font-family: "GetSchwifty", cursive;
+  font-size: 1rem;
+  color: #4DD9FF;
+  margin: 4px;
+
+  text-shadow:
+     0 0 10px #7CFF00;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <div id="tsparticles-estrelas"></div>
+    <div id="tsparticles-portais"></div>
+    <header>
+        <div class="logo"><img src="./img/Rick_and_Morty.svg" alt=""></div>
+        <nav>
+            <ul class="navbar">
+                <li><a href="">Personagens</a></li>
+                <li><a href="">Episodio</a></li>
+                <li><a href="">Locais</a></li>
+                <li>
+                    <form>
+                        <input
+                        type="search"
+                        id="search"
+                        class="search-input"
+                        name="q"
+                        placeholder="Pesquisar..."
+                        >
+                    </form>
+                </li>
+            </ul>
+        </nav>
+    </header>    
+    <div class="filtros">
+        <button onclick="filtrarPorStatus('Alive')"></button>
+        <button onclick="filtrarPorStatus('Dead')"></button>
+        <button onclick="filtrarPorStatus('unknown')"></button>
+    </div>
+    <div class="main"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@3.0.3/tsparticles.bundle.min.js"></script>    
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
